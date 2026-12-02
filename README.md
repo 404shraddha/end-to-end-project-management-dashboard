@@ -75,4 +75,90 @@ project-management/
 └── README.md
 ```
 
-## Local
+## Local Development
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+- A configured database supported by the Prisma schema
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/404shraddha/end-to-end-project-management-dashboard.git
+
+cd end-to-end-project-management-dashboard
+```
+
+### 2. Configure the Backend
+
+```bash
+cd server
+npm install
+```
+
+Create a `.env` file in the `server` directory and configure the required environment variables, including the database connection string.
+
+Generate the Prisma Client:
+
+```bash
+npx prisma generate
+```
+
+Run database migrations if required by the project configuration:
+
+```bash
+npx prisma migrate deploy
+```
+
+Start the backend using the development script defined in `server/package.json`.
+
+### 3. Configure the Frontend
+
+Open a separate terminal:
+
+```bash
+cd client
+npm install
+```
+
+Create a `.env` file in the `client` directory and configure the required frontend environment variables, including the backend API URL.
+
+Start the frontend development server:
+
+```bash
+npm run dev
+```
+
+## Environment Configuration
+
+The application uses separate environment files for frontend and backend configuration.
+
+- `client/.env`: Frontend configuration and API endpoint.
+- `server/.env`: Backend configuration, database credentials, and service credentials.
+
+Refer to the application's configuration files for the exact variable names and required values.
+
+**Security:** Environment files containing credentials or secrets must not be committed to version control.
+
+## Deployment
+
+The frontend and backend can be deployed independently.
+
+Deployment configuration depends on the hosting provider, database infrastructure, environment variables, and Prisma setup.
+
+## Future Improvements
+
+Potential areas for further development include:
+
+- Advanced project reporting and analytics.
+- Enhanced role-based access control.
+- Project milestone and dependency tracking.
+- Automated notifications and reminders.
+- Extended activity logs and audit trails.
+
+## License
+
+This project is licensed under the MIT License.

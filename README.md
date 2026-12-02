@@ -1,4 +1,4 @@
-# Project Management Dashboard
+# Full-Stack Project Management App
 
 A full-stack project management application for organising workspaces, managing projects, coordinating teams, and tracking task progress. The platform provides centralised project visibility through workspace-level management and project analytics.
 
